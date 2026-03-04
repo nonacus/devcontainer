@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth status)",
+      "Bash(git init)",
+      "mcp__gitkraken__git_add_or_commit"
+    ]
+  }
+}
